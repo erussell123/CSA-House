@@ -1,9 +1,14 @@
 public class House
 {
     //create 4 instance variables (one String, one boolean, two integers)
-
+    import java.util.Scanner;
+    Scanner input = new Scanner(System.in);
+    private String address;
+    private boolean forSale;
+    private int numberOfBedrooms;
+    private int squareFeet;
     //create a default constructor
-
+    
     //create a constructor
 
     //create 4 accessors/"Getters"
