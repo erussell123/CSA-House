@@ -50,7 +50,7 @@ public String toString(){
 return "Address: " + address + ", for sale: " + forSale + ", number of bedrooms: " + numberOfBedrooms + ", square feet: " + squareFeet; 
 }
     //create a .equals method
-
+    public boolean equals(
 
     
     public int printShowingSchedule(int startHour, int endHour, int showingMinutes){
@@ -59,6 +59,13 @@ return "Address: " + address + ", for sale: " + forSale + ", number of bedrooms:
     * end time, and how long each showing will last. Return the
     * number of possible showings during that time frame.
     */
+import java.util.Scanner;
+Scanner input = new Scanner(System.in);
+System.out.println("When will the showing start?");
+startHour = input.nextInt();
+System.out.println("When will the showing end?");
+endHour = input.nextInt();
+showingMinutes = (endHour - startHour) * 60;
 return "The tour will start at " + startHour + ":00 and will end at " + endHour + ":00. It will last for " + showingMinutes + " Minutes.";
     }
 }
