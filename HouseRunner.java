@@ -10,7 +10,8 @@ public class HouseRunner
         
         //create 3 house objects (one with default values)
         House H1 = new House();
-        House H2 = new House(
+        House H2 = new House("123 road rd", true, 3, 2000);
+        House H3 = new House("800 Worlds Fair Park Dr", false, 30, 50000);
         //compare two houses to each other and print the result
 
         //print one of the houses' instance variables
