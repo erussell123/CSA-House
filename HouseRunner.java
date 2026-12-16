@@ -1,6 +1,6 @@
-/*  Name:
+/*  Name: Everett Russell
     Assignment: House Project Midterm
-    Date:
+    Date: 12/16/2026
  */
 
 public class HouseRunner
