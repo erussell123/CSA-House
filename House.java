@@ -53,8 +53,15 @@ public String toString(){
 return "Address: " + address + ", for sale: " + forSale + ", number of bedrooms: " + numberOfBedrooms + ", square feet: " + squareFeet; 
 }
     //create a .equals method
-    
-    
+    public boolean equals(House h1, House h2){
+    if(h1.getAddress() == h2.getAddress() && h1.getForSale() == h2.getForSale() && h1.getNumberOfBedrooms() == h2.getNumberOfBedrooms() && h1.getSquareFeet() == h2.getSquareFeet())
+    {
+        return true;
+    }
+    else{
+        return false;
+    }
+    }
     
     public int printShowingSchedule(int startHour, int endHour, int showingMinutes){
     /*create a method that prints the showing schedule
