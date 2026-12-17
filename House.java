@@ -1,5 +1,8 @@
+import java.util.Scanner;
 public class House
 {
+    
+    Scanner input = new Scanner(System.in);
     //create 4 instance variables (one String, one boolean, two integers)
     private String address;
     private boolean forSale;
@@ -8,7 +11,7 @@ public class House
     //create a default constructor
     public House(){
     address = null;
-    forsale = false;
+    forSale = false;
     numberOfBedrooms = 0;
     squareFeet = 0;
     }
@@ -50,8 +53,8 @@ public String toString(){
 return "Address: " + address + ", for sale: " + forSale + ", number of bedrooms: " + numberOfBedrooms + ", square feet: " + squareFeet; 
 }
     //create a .equals method
-    public boolean equals(
-
+    
+    
     
     public int printShowingSchedule(int startHour, int endHour, int showingMinutes){
     /*create a method that prints the showing schedule
@@ -59,13 +62,10 @@ return "Address: " + address + ", for sale: " + forSale + ", number of bedrooms:
     * end time, and how long each showing will last. Return the
     * number of possible showings during that time frame.
     */
-import java.util.Scanner;
-Scanner input = new Scanner(System.in);
-System.out.println("When will the showing start?");
-startHour = input.nextInt();
-System.out.println("When will the showing end?");
-endHour = input.nextInt();
-showingMinutes = (endHour - startHour) * 60;
-return "The tour will start at " + startHour + ":00 and will end at " + endHour + ":00. It will last for " + showingMinutes + " Minutes.";
-    }
+int possibleShowings = (endHour - startHour) * 60 / showingMinutes;
+System.out.println(possibleShowings);
+
+return 1;
+
+   }
 }
